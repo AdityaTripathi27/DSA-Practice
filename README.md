@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0045-jump-game-ii](https://github.com/AdityaTripathi27/DSA-Practice/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/AdityaTripathi27/DSA-Practice/tree/master/0053-maximum-subarray) |
 | [0073-set-matrix-zeroes](https://github.com/AdityaTripathi27/DSA-Practice/tree/master/0073-set-matrix-zeroes) |
 | [0078-subsets](https://github.com/AdityaTripathi27/DSA-Practice/tree/master/0078-subsets) |
@@ -164,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0045-jump-game-ii](https://github.com/AdityaTripathi27/DSA-Practice/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/AdityaTripathi27/DSA-Practice/tree/master/0053-maximum-subarray) |
 | [0070-climbing-stairs](https://github.com/AdityaTripathi27/DSA-Practice/tree/master/0070-climbing-stairs) |
 | [0152-maximum-product-subarray](https://github.com/AdityaTripathi27/DSA-Practice/tree/master/0152-maximum-product-subarray) |
@@ -297,6 +299,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0045-jump-game-ii](https://github.com/AdityaTripathi27/DSA-Practice/tree/master/0045-jump-game-ii) |
 | [0881-boats-to-save-people](https://github.com/AdityaTripathi27/DSA-Practice/tree/master/0881-boats-to-save-people) |
 ## Timsort
 |  |

@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/AdityaTripathi27/DSA-Practice/tree/master/0053-maximum-subarray) |
 | [0056-merge-intervals](https://github.com/AdityaTripathi27/DSA-Practice/tree/master/0056-merge-intervals) |
 | [0073-set-matrix-zeroes](https://github.com/AdityaTripathi27/DSA-Practice/tree/master/0073-set-matrix-zeroes) |
+| [0074-search-a-2d-matrix](https://github.com/AdityaTripathi27/DSA-Practice/tree/master/0074-search-a-2d-matrix) |
 | [0078-subsets](https://github.com/AdityaTripathi27/DSA-Practice/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/AdityaTripathi27/DSA-Practice/tree/master/0090-subsets-ii) |
 | [0128-longest-consecutive-sequence](https://github.com/AdityaTripathi27/DSA-Practice/tree/master/0128-longest-consecutive-sequence) |
@@ -103,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0074-search-a-2d-matrix](https://github.com/AdityaTripathi27/DSA-Practice/tree/master/0074-search-a-2d-matrix) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/AdityaTripathi27/DSA-Practice/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/AdityaTripathi27/DSA-Practice/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/AdityaTripathi27/DSA-Practice/tree/master/0209-minimum-size-subarray-sum) |
@@ -282,6 +284,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/AdityaTripathi27/DSA-Practice/tree/master/0073-set-matrix-zeroes) |
+| [0074-search-a-2d-matrix](https://github.com/AdityaTripathi27/DSA-Practice/tree/master/0074-search-a-2d-matrix) |
 ## Heap (Priority Queue)
 |  |
 | ------- |

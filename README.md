@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/AdityaTripathi27/DSA-Practice/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/AdityaTripathi27/DSA-Practice/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0090-subsets-ii](https://github.com/AdityaTripathi27/DSA-Practice/tree/master/0090-subsets-ii) |
+| [0118-pascals-triangle](https://github.com/AdityaTripathi27/DSA-Practice/tree/master/0118-pascals-triangle) |
 | [0128-longest-consecutive-sequence](https://github.com/AdityaTripathi27/DSA-Practice/tree/master/0128-longest-consecutive-sequence) |
 | [0152-maximum-product-subarray](https://github.com/AdityaTripathi27/DSA-Practice/tree/master/0152-maximum-product-subarray) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/AdityaTripathi27/DSA-Practice/tree/master/0153-find-minimum-in-rotated-sorted-array) |
@@ -177,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0045-jump-game-ii](https://github.com/AdityaTripathi27/DSA-Practice/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/AdityaTripathi27/DSA-Practice/tree/master/0053-maximum-subarray) |
 | [0070-climbing-stairs](https://github.com/AdityaTripathi27/DSA-Practice/tree/master/0070-climbing-stairs) |
+| [0118-pascals-triangle](https://github.com/AdityaTripathi27/DSA-Practice/tree/master/0118-pascals-triangle) |
 | [0152-maximum-product-subarray](https://github.com/AdityaTripathi27/DSA-Practice/tree/master/0152-maximum-product-subarray) |
 | [0509-fibonacci-number](https://github.com/AdityaTripathi27/DSA-Practice/tree/master/0509-fibonacci-number) |
 | [0746-min-cost-climbing-stairs](https://github.com/AdityaTripathi27/DSA-Practice/tree/master/0746-min-cost-climbing-stairs) |
